@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Düğün Davetiyesi - Tuğçe & Tayfur</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- 1. Sayfa -->
+  <section class="page page1">
+    <div class="overlay">
+      <h1>Tuğçe & Tayfur</h1>
+      <p class="intro">Bir ömür boyu sürecek beraberliğimize ilk adımı atarken siz değerli dostlarımızı aramızda görmekten mutluluk duyarız.</p>
+      <p class="scroll-down">Detaylar için aşağı kaydırınız.</p>
+    </div>
+  </section>
+
+  <!-- 2. Sayfa -->
+  <section class="page page2">
+    <div class="info-box">
+      <h2>Düğün Bilgileri</h2>
+      <p><strong>Adres:</strong> Denizköşkler, Dr. Sadık Ahmet Cd. No:35, 34315 Avcılar/İstanbul</p>
+      <p><strong>Tarih:</strong> 4 Ekim 2025 Cumartesi</p>
+      <p><strong>Saat:</strong> 19:00 - <strong>Nikah:</strong> 19:15</p>
+      <a href="https://maps.google.com?q=Denizköşkler, Dr. Sadık Ahmet Cd. No:35, 34315 Avcılar/İstanbul" target="_blank" class="map-btn">Yol Tarifi</a>
+      <div id="countdown"></div>
+    </div>
+  </section>
+
+  <!-- 3. Sayfa -->
+  <section class="page page3">
+    <div class="form-container">
+      <h2>Katılım Bildirimi</h2>
+      <form action="https://formsubmit.co/tt16052025@gmail.com" method="POST">
+        <input type="text" name="Adınız Soyadınız" placeholder="Adınız Soyadınız" required>
+        <input type="number" name="Katılımcı Sayısı" placeholder="Katılımcı Sayısı" required>
+        <button type="submit">Gönder</button>
+        <input type="hidden" name="_next" value="https://tugcetayfur.vercel.app/tesekkur.html">
+        <input type="hidden" name="_captcha" value="false">
+      </form>
+    </div>
+  </section>
+</body>
+</html>

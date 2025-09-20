@@ -1,0 +1,113 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Times New Roman', serif;
+  scroll-behavior: smooth;
+}
+
+.page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.page1 {
+  background: url('ahlar köprüsü.png') no-repeat center center/cover;
+  position: relative;
+  filter: blur(3px);
+}
+
+.page1 .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.8);
+}
+
+.page1 h1 {
+  font-size: 2.5em;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.page1 .intro {
+  font-size: 1.2em;
+  font-style: italic;
+  margin: 20px;
+}
+
+.page1 .scroll-down {
+  font-size: 0.9em;
+  font-family: Calibri, sans-serif;
+  position: absolute;
+  bottom: 20px;
+}
+
+.page2 {
+  background-color: #e6f9e6;
+  padding: 40px;
+}
+
+.page2 .info-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  font-size: 1.2em; /* Daha büyük yazı boyutu */
+  line-height: 1.8; /* Okunabilirlik için */
+  text-align: center;
+}
+
+.page2 .info-box h2 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+}
+
+.map-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: green;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1em;
+}
+
+.page3 {
+  background: url('İSTEME.jpg') no-repeat center center/cover;
+  padding: 40px;
+}
+
+.form-container {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.form-container input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-container button {
+  background-color: green;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
